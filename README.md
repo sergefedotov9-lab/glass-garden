@@ -1,20 +1,20 @@
-# Круглый квартал
+# Круглый город
 
-«Круглый квартал» — игра «три в ряд» с градостроительством. Собирайте ряды из стеклянных шаров, зарабатывайте очки и тратьте их на развитие города.
+«Круглый город» — игра «три в ряд» с градостроительством. Собирайте ряды из стеклянных шаров, зарабатывайте очки и тратьте их на развитие города.
 
 ## Скачать для Android
 
-[Скачать APK 1.31.1](https://github.com/sergefedotov9-lab/glass-garden/releases/download/v1.31.1/KruglyKvartal-1.31.1-OneTileTowers.apk) · [Страница релиза](https://github.com/sergefedotov9-lab/glass-garden/releases/tag/v1.31.1) · [Обсуждение в Telegram](https://t.me/krugly_kvartal)
+[Скачать APK 1.31.3](https://github.com/sergefedotov9-lab/glass-garden/releases/download/v1.31.3/KruglyGorod-1.31.3.apk) · [Страница релиза](https://github.com/sergefedotov9-lab/glass-garden/releases/tag/v1.31.3) · [Обсуждение в Telegram](https://t.me/krugly_kvartal)
 
-Для перехода с прежней сборки установите актуальную APK. Из-за другой подписи она устанавливается как отдельное приложение, и прежнее сохранение в неё автоматически не переносится. Если хотите заменить старое приложение, удалите его перед установкой. **При удалении старого приложения его город и прогресс будут потеряны.**
+Если у вас установлена версия 1.31.2 или 1.31.1 OneTileTowers, установите обновление поверх неё, чтобы сохранить город. У более старого релиза была другая подпись, и его прогресс автоматически не переносится.
 
 Игра работает без интернета на Android 7.0 и новее. Прогресс хранится на устройстве.
 
-## Скриншоты версии 1.31.1
+## Скриншоты игры
 
 | Головоломка | Строительство и выбор зон |
 | --- | --- |
-| <a href="docs/screenshots/v1.31.1/puzzle.webp"><img src="docs/screenshots/v1.31.1/puzzle.webp" width="285" alt="Игровое поле со стеклянными шарами"></a> | <a href="docs/screenshots/v1.31.1/construction.webp"><img src="docs/screenshots/v1.31.1/construction.webp" width="285" alt="Панель строительства с тремя типами зон"></a> |
+| <a href="docs/screenshots/v1.31.3/puzzle.webp"><img src="docs/screenshots/v1.31.3/puzzle.webp" width="285" alt="Игровое поле со стеклянными шарами"></a> | <a href="docs/screenshots/v1.31.1/construction.webp"><img src="docs/screenshots/v1.31.1/construction.webp" width="285" alt="Панель строительства с тремя типами зон"></a> |
 
 ### Город в режиме «Панорама»
 
