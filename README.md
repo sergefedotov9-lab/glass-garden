@@ -2,9 +2,12 @@
 
 «Круглый квартал» — игра «три в ряд» с градостроительством. Собирайте ряды из стеклянных шаров, зарабатывайте очки и тратьте их на развитие города.
 
+> **[Вступить в Telegram-группу «Круглый квартал»](https://t.me/krugly_kvartal)**  
+> Здесь выходят новости игры. Делитесь скриншотами своих городов, сообщайте об ошибках и предлагайте идеи для обновлений.
+
 ## Скачать для Android
 
-[Скачать APK 1.31.4](https://github.com/sergefedotov9-lab/glass-garden/releases/download/v1.31.4/KruglyKvartal-1.31.4.apk) · [Страница релиза](https://github.com/sergefedotov9-lab/glass-garden/releases/tag/v1.31.4) · [Обсуждение в Telegram](https://t.me/krugly_kvartal)
+[Скачать APK 1.31.4](https://github.com/sergefedotov9-lab/glass-garden/releases/download/v1.31.4/KruglyKvartal-1.31.4.apk) · [Страница релиза](https://github.com/sergefedotov9-lab/glass-garden/releases/tag/v1.31.4)
 
 Если у вас установлена версия 1.31.3, 1.31.2 или 1.31.1 OneTileTowers, установите обновление поверх неё, чтобы сохранить город. У более старого релиза была другая подпись, и его прогресс автоматически не переносится.
 
